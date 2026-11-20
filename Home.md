@@ -8,12 +8,12 @@ game and system mods.
 
 ## Find your way around
 
-| I want to...                      | Start here                                  |
-|-----------------------------------|---------------------------------------------|
-| Upgrade an existing installation  | [Migration guides](migrations/)             |
-| Move from the 1.0.x line to 2.0.0 | [1.0.x → 2.0.0](migrations/1.0.x-to-2.0.0/) |
-| Update a 2.0.0 installation       | [2.0.0 → 2.0.1](migrations/2.0.0-to-2.0.1/) |
-| Understand the project layout     | [Project modules](#project-modules)         |
+| I want to...                      | Start here                                        |
+|-----------------------------------|---------------------------------------------------|
+| Upgrade an existing installation  | [Migration guides](migrations/)                   |
+| Move from the 1.0.x line to 2.0.0 | [1.0.x → 2.0.0](migrations/1.0.x-to-2.0.0/)       |
+| Update a 2.0.0 installation       | [2.0.0 → 2.0.1](migrations/2.x/2.0.0-to-2.0.1.md) |
+| Understand the project layout     | [Project modules](#project-modules)               |
 
 ## What makes TriviaThrone modular?
 
